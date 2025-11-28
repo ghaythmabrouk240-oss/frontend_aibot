@@ -6,8 +6,11 @@ export default defineConfig({
   resolve: {
     extensions: ['.js', '.jsx', '.ts', '.tsx']
   },
+  build: {
+    outDir: 'dist'
+  },
   server: {
-    port: 3000,
+    port: 5173,
     open: true // Automatically open browser
   }
 })
